@@ -1,0 +1,25 @@
+{
+    "dataset_name": "olist_sellers_dataset",
+    "file_name": "olist_sellers_dataset.csv",
+    "rows": 3095,
+    "columns": 4,
+    "size_mb": 0.17,
+    "column_names": [
+        "seller_id",
+        "seller_zip_code_prefix",
+        "seller_city",
+        "seller_state"
+    ],
+    "data_types": {
+        "seller_id": "object",
+        "seller_zip_code_prefix": "int64",
+        "seller_city": "object",
+        "seller_state": "object"
+    },
+    "missing_values": {
+        "seller_id": 0,
+        "seller_zip_code_prefix": 0,
+        "seller_city": 0,
+        "seller_state": 0
+    }
+}

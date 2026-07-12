@@ -1,0 +1,10 @@
+Dataset,Rows,Columns,Missing Values,Duplicate Rows
+olist_customers_dataset.csv,99441,6,0,0
+olist_geolocation_dataset.csv,738332,5,0,0
+olist_order_items_dataset.csv,112650,9,0,0
+olist_order_payments_dataset.csv,103886,6,0,0
+olist_order_reviews_dataset.csv,99224,8,145903,0
+olist_orders_dataset.csv,99441,15,7873,0
+olist_products_dataset.csv,32951,10,1840,0
+olist_sellers_dataset.csv,3095,4,0,0
+product_category_name_translation.csv,71,2,0,0

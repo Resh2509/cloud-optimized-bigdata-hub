@@ -1,0 +1,28 @@
+{
+    "dataset_name": "olist_geolocation_dataset",
+    "file_name": "olist_geolocation_dataset.csv",
+    "rows": 1000163,
+    "columns": 5,
+    "size_mb": 58.44,
+    "column_names": [
+        "geolocation_zip_code_prefix",
+        "geolocation_lat",
+        "geolocation_lng",
+        "geolocation_city",
+        "geolocation_state"
+    ],
+    "data_types": {
+        "geolocation_zip_code_prefix": "int64",
+        "geolocation_lat": "float64",
+        "geolocation_lng": "float64",
+        "geolocation_city": "object",
+        "geolocation_state": "object"
+    },
+    "missing_values": {
+        "geolocation_zip_code_prefix": 0,
+        "geolocation_lat": 0,
+        "geolocation_lng": 0,
+        "geolocation_city": 0,
+        "geolocation_state": 0
+    }
+}

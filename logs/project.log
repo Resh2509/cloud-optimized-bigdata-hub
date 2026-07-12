@@ -1,0 +1,20 @@
+2026-07-11 22:45:28 | INFO | Starting Dataset Inspection
+2026-07-11 22:45:28 | INFO | Reading olist_customers_dataset.csv
+2026-07-11 22:45:29 | SUCCESS | Metadata saved -> olist_customers_dataset_metadata.json
+2026-07-11 22:45:29 | INFO | Reading olist_geolocation_dataset.csv
+2026-07-11 22:45:31 | SUCCESS | Metadata saved -> olist_geolocation_dataset_metadata.json
+2026-07-11 22:45:31 | INFO | Reading olist_order_items_dataset.csv
+2026-07-11 22:45:31 | SUCCESS | Metadata saved -> olist_order_items_dataset_metadata.json
+2026-07-11 22:45:31 | INFO | Reading olist_order_payments_dataset.csv
+2026-07-11 22:45:32 | SUCCESS | Metadata saved -> olist_order_payments_dataset_metadata.json
+2026-07-11 22:45:32 | INFO | Reading olist_order_reviews_dataset.csv
+2026-07-11 22:45:32 | SUCCESS | Metadata saved -> olist_order_reviews_dataset_metadata.json
+2026-07-11 22:45:33 | INFO | Reading olist_orders_dataset.csv
+2026-07-11 22:45:33 | SUCCESS | Metadata saved -> olist_orders_dataset_metadata.json
+2026-07-11 22:45:34 | INFO | Reading olist_products_dataset.csv
+2026-07-11 22:45:34 | SUCCESS | Metadata saved -> olist_products_dataset_metadata.json
+2026-07-11 22:45:34 | INFO | Reading olist_sellers_dataset.csv
+2026-07-11 22:45:34 | SUCCESS | Metadata saved -> olist_sellers_dataset_metadata.json
+2026-07-11 22:45:34 | INFO | Reading product_category_name_translation.csv
+2026-07-11 22:45:34 | SUCCESS | Metadata saved -> product_category_name_translation_metadata.json
+2026-07-11 22:45:34 | SUCCESS | Inspection Completed Successfully

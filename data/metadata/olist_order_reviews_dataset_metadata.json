@@ -1,0 +1,34 @@
+{
+    "dataset_name": "olist_order_reviews_dataset",
+    "file_name": "olist_order_reviews_dataset.csv",
+    "rows": 99224,
+    "columns": 7,
+    "size_mb": 13.78,
+    "column_names": [
+        "review_id",
+        "order_id",
+        "review_score",
+        "review_comment_title",
+        "review_comment_message",
+        "review_creation_date",
+        "review_answer_timestamp"
+    ],
+    "data_types": {
+        "review_id": "object",
+        "order_id": "object",
+        "review_score": "int64",
+        "review_comment_title": "object",
+        "review_comment_message": "object",
+        "review_creation_date": "object",
+        "review_answer_timestamp": "object"
+    },
+    "missing_values": {
+        "review_id": 0,
+        "order_id": 0,
+        "review_score": 0,
+        "review_comment_title": 87656,
+        "review_comment_message": 58247,
+        "review_creation_date": 0,
+        "review_answer_timestamp": 0
+    }
+}

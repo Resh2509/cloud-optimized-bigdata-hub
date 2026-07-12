@@ -1,0 +1,15 @@
+============================================================
+Cloud Optimized Big Data Hub
+============================================================
+
+Generated : 2026-07-12 18:42:49.098858
+
+Datasets Processed : 9
+Total Rows         : 1,289,091
+Missing Values     : 155,616
+Duplicate Rows     : 0
+
+Pipeline Status : SUCCESS
+Spark Status    : SUCCESS
+Warehouse Load  : SUCCESS
+Validation      : SUCCESS

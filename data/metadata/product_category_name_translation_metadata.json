@@ -1,0 +1,19 @@
+{
+    "dataset_name": "product_category_name_translation",
+    "file_name": "product_category_name_translation.csv",
+    "rows": 71,
+    "columns": 2,
+    "size_mb": 0.0,
+    "column_names": [
+        "product_category_name",
+        "product_category_name_english"
+    ],
+    "data_types": {
+        "product_category_name": "object",
+        "product_category_name_english": "object"
+    },
+    "missing_values": {
+        "product_category_name": 0,
+        "product_category_name_english": 0
+    }
+}

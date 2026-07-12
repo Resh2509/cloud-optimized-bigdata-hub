@@ -1,0 +1,28 @@
+{
+    "dataset_name": "olist_order_payments_dataset",
+    "file_name": "olist_order_payments_dataset.csv",
+    "rows": 103886,
+    "columns": 5,
+    "size_mb": 5.51,
+    "column_names": [
+        "order_id",
+        "payment_sequential",
+        "payment_type",
+        "payment_installments",
+        "payment_value"
+    ],
+    "data_types": {
+        "order_id": "object",
+        "payment_sequential": "int64",
+        "payment_type": "object",
+        "payment_installments": "int64",
+        "payment_value": "float64"
+    },
+    "missing_values": {
+        "order_id": 0,
+        "payment_sequential": 0,
+        "payment_type": 0,
+        "payment_installments": 0,
+        "payment_value": 0
+    }
+}
