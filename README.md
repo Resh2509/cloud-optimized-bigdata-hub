@@ -1,5 +1,7 @@
 # ☁️ Cloud Optimized Big Data Hub
 
+InternID : CITS5207
+
 A complete end-to-end Big Data Engineering and Analytics platform built using Python, PostgreSQL, Streamlit, Power BI, and Apache Spark concepts.
 
 The project extracts raw e-commerce data, validates and cleans it through an ETL pipeline, stores it in a PostgreSQL data warehouse using a Star Schema, and provides interactive dashboards for business analytics.
